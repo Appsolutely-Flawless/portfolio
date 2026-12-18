@@ -24,12 +24,12 @@ A premium cognac brand with an e-commerce presence and supporting digital market
 
 [Read the case study](projects/lextase.md)
 
-### RoleRoom
-An acting and casting platform concept designed around performer profiles, clearer submission processes and tools to support the casting journey. The project has included a working preview of key account and performer workflows.
+### Chanice AB
+A personal-brand website project focused on presenting an individual brand through a considered digital experience.
 
-**Focus:** Platform design, user journeys, profile management, permissions and product development.
+**Focus:** Personal-brand presentation, website structure and responsive digital design.
 
-[Read the case study](projects/role-room.md)
+[Read the case study](projects/chanice-ab.md)
 
 ### Laughing On L’Ex
 A comedy and live-entertainment brand developing premium events, partnerships and audience experiences.
