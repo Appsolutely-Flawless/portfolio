@@ -13,7 +13,7 @@ A multiplayer card-game product being developed across a game client, API servic
 
 **Focus:** Application architecture, game experience, API development, database-backed services, testing and product delivery.
 
-[Read the case study](projects/no-jokers.md)
+[View the No Jokers showcase](https://appsolutely-flawless.github.io/portfolio/no-jokers.html) · [Read the technical case study](projects/no-jokers.md)
 
 ### L’Extase Cognac
 A premium cognac brand with an e-commerce presence and supporting digital marketing activity.
